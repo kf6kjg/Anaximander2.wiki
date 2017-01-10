@@ -12,7 +12,7 @@ Setup should be as simple as:
 1. Clone the repo.
 2. Compile - Linux is the only OS I'm targeting, but there's currently nothing that I can remember in the code that's Linux-only.
 3. Copy Anaximander.sample.ini to Anaximander.ini and edit as needed.
-4. In app.config change the 'param name="Environment" value="development" /' value from "development" to "testing" or "release" - or even "inworldz_GRIDNAME".
+4. In app.config change the 'param name="Environment" value="development" /' value from "development" to "testing" or "production" - or even "inworldz_GRIDNAME".
 5. Execute.
 
 If you choose to operate in single-shot mode then you need the additional step of scheduling when to run the executable.
